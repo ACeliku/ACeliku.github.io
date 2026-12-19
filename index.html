@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Armir Celiku: AI business consulting and delivery</title>
+<meta name="description" content="Armir Celiku connects what the business needs with what AI can safely do: use-case scoping, workflow tools that keep a person in control, and delivery for Saudi clients.">
+<!-- The next line keeps this page out of search engines. Delete it when you want the page to be found on Google. -->
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Armir Celiku: AI business consulting and delivery">
+<meta property="og:description" content="Use-case scoping, workflow tools that keep a person in control, and delivery for Saudi clients.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://aceliku.github.io/assets/portrait.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&amp;family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to the work</a>
+<div class="page">
+
+<header class="top">
+  <a class="wordmark" href="#top">Armir Celiku</a>
+  <nav aria-label="Sections">
+    <a href="#work">Work</a>
+    <a href="#experience">Experience</a>
+    <a href="#credentials">Credentials</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <h1>I connect what the business needs with what AI can safely do.</h1>
+  <div class="row">
+    <div class="main">
+      <p class="lede">I’m a business development and project manager at iLead Swiss Institute. I run consulting and training engagements for Saudi clients, and I build internal AI tools for proposals and sales work. Before that I co-founded Dialogo, an early-stage venture working on AI-agent orchestration.</p>
+      <p class="lede">In my first year in sales I originated and closed <mark data-note="n-closed">$500K in signed consulting contracts</mark>. I built a proposal workflow that cut turnaround from <mark data-note="n-turnaround">at least two weeks to about two days</mark>. And I host AI sessions for <mark data-note="n-rooms">board and C-suite audiences</mark> at major Saudi organisations.</p>
+    </div>
+    <aside class="margin">
+      <figure>
+        <img class="portrait" src="assets/portrait.jpg" width="400" height="400" alt="Armir Celiku speaking into a microphone at an event">
+        <figcaption class="meta">Based in Tetovo, North Macedonia. Working with clients in Saudi Arabia since 2024.</figcaption>
+      </figure>
+      <p class="note" id="n-closed">Closed revenue: contracts I originated and signed myself. Not pipeline.</p>
+      <p class="note" id="n-turnaround">Before: five contributors across four departments. After: one person, quality control included.</p>
+      <p class="note" id="n-rooms">Client names are left out of this page. I’m glad to talk about them in person.</p>
+      <p class="note plain">Every highlighted figure on this page has a note like these, saying what it means and what it doesn’t.</p>
+    </aside>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="h-do">
+  <div class="band-head">
+    <h2 id="h-do">How an engagement runs</h2>
+  </div>
+  <ol class="steps">
+    <li>
+      <h3>Scope the use case</h3>
+      <p>I sit with the people who own the process, map how the work is done today, and write down what a tool must do and how we will know it works: requirements documents, user stories with acceptance criteria, process models and decision tables.</p>
+    </li>
+    <li>
+      <h3>Build the workflow</h3>
+      <p>I build it myself in Python and JavaScript: agents, retrieval, document generation, browser automation. A person approves before anything is written to the CRM, and no price goes into a proposal without a reviewed match.</p>
+    </li>
+    <li>
+      <h3>Deliver to the people who decide</h3>
+      <p>I manage the engagement to the end: stakeholders, outside experts, deadlines, status meetings, steering updates and approval gates. The audiences run from graduate programmes to boards and the C-suite.</p>
+    </li>
+  </ol>
+</section>
+
+<section class="band" id="work" aria-labelledby="h-work">
+  <div class="band-head">
+    <h2 id="h-work">Selected work</h2>
+    <p>Each entry says how far the work went: research, prototype, tested by a team, or in use. A prototype is called a prototype.</p>
+  </div>
+
+  <article class="entry first">
+    <div class="row">
+      <div class="main">
+        <h3>Proposal workflow</h3>
+        <p class="status meta"><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span>In use, internal tool</p>
+        <p class="lead">A proposal that took <mark data-note="n-prop">at least two weeks and five contributors across four departments</mark> now takes one person about two days, quality control included.</p>
+        <p>A client’s request arrives with a list of what they need. The workflow reads it, matches each requested item to the catalogue, prices it, and builds an editable PowerPoint proposal and a PDF pack. Python builders combine the request, templates, catalogues and pricing logic, with source checks, revision validation and visual quality control.</p>
+        <p>The rule that holds it together: no closest-available match. If a requested item has no genuine match in the catalogue, the field stays empty, because a loose match gives a wrong price. Matching is done by a person and AI together, and the result is kept as a reviewed match file.</p>
+      </div>
+      <aside class="margin">
+        <dl class="facts meta">
+          <div><dt>Where</dt><dd>iLead Swiss Institute</dd></div>
+          <div><dt>Built with</dt><dd>Python, python-pptx, PyMuPDF, openpyxl, LLM APIs</dd></div>
+        </dl>
+        <p class="note" id="n-prop">Compared with the process it replaced. The two days include quality control.</p>
+      </aside>
+      <div class="wide">
+        <ol class="flow" data-flow aria-label="Proposal workflow, step by step">
+          <li><b>Inputs</b>The client’s request, templates, the catalogue and the price logic</li>
+          <li><b>Code</b>Parses the request into the items the client asked for</li>
+          <li><b>AI</b>Proposes a match for each item</li>
+          <li class="person"><b>Person</b>Reviews every match. No genuine match, no price</li>
+          <li><b>Code</b>Prices the matched items, builds the proposal, checks sources, revisions and layout</li>
+        </ol>
+        <p class="note plain flow-note">In every diagram on this page, the highlighted step is a person.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="entry">
+    <div class="row">
+      <div class="main">
+        <h3>CRM and call-note automation</h3>
+        <p class="status meta"><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span>Tested by the sales team</p>
+        <p class="lead">Research and CRM administration take a salesperson <mark data-note="n-crm">about three of eight working hours a day</mark>. This tool is built to take that work over, and nothing is written without a person’s approval.</p>
+        <p>CRMAssist is built in Node.js with Playwright. It automates sales tasks, CRM notes and contact enrichment, with deduplication and checkpointed batch operations. A companion workflow retrieves call recordings from the phone system, transcribes them locally with Whisper, matches the call to a CRM contact and drafts the note. It waits for approval before saving the note or creating follow-up tasks.</p>
+        <ul class="plainlist">
+          <li>Every write is a dry run by default and needs a person’s approval.</li>
+          <li>Duplicate checks use several signals: name, email and phone variants.</li>
+          <li>Existing fields are never overwritten, and bulk task changes pass an owner-safety check.</li>
+          <li>A health gate on the read path and a canary on the write path run before any batch.</li>
+        </ul>
+        <p>Other salespeople tested it, and the company then decided to build its features into the CRM it uses.</p>
+      </div>
+      <aside class="margin">
+        <dl class="facts meta">
+          <div><dt>Where</dt><dd>iLead Swiss Institute</dd></div>
+          <div><dt>Built with</dt><dd>Node.js, Playwright and CDP, Whisper run locally, 3CX recordings</dd></div>
+        </dl>
+        <p class="note" id="n-crm">My estimate from doing the job, not a timed study.</p>
+      </aside>
+      <div class="wide">
+        <ul class="flow gates" aria-label="Gates before a CRM write">
+          <li><b>Health gate</b>The read path is checked first</li>
+          <li><b>Dry run</b>Shows what would change, and is the default</li>
+          <li class="person"><b>Person</b>Approves the write</li>
+          <li><b>Canary</b>The write path is tested before a batch</li>
+        </ul>
+        <p class="note plain flow-note">All four come before a batch write. Batches are checkpointed.</p>
+      </div>
+    </div>
+  </article>
+
+  <article class="entry">
+    <div class="row">
+      <div class="main">
+        <h3>AI literacy analytics for a Saudi aviation and logistics client</h3>
+        <p class="status meta"><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span>Delivered to a client</p>
+        <p class="lead">A Power BI report and a 16-slide board deck that keep apart what was measured and what people said about themselves.</p>
+        <p>Both were built from the assessment data of an AI literacy programme for a major Saudi aviation and logistics client. Board members saw them, and so did the client’s learning and development, operations and support-services teams. The report separates calculated scores from self-reported measures and shows its evidence boundary: how many people the numbers actually cover.</p>
+        <p>The assessment, the forms and the board presentation were produced with a harness I built with Claude Code. Done by hand, I estimate the same chain at <mark data-note="n-chain">two to three people for one to two weeks</mark>.</p>
+      </div>
+      <aside class="margin">
+        <dl class="facts meta">
+          <div><dt>Where</dt><dd>iLead Swiss Institute, for a client</dd></div>
+          <div><dt>Built with</dt><dd>Power BI, PowerPoint, Microsoft Forms, Claude Code</dd></div>
+        </dl>
+        <p class="note" id="n-chain">My estimate. Nobody timed the manual version.</p>
+        <p class="note plain">The programme sat inside the client’s wider AI transformation effort. My part was the programme and its measurement, not the transformation as a whole.</p>
+      </aside>
+    </div>
+  </article>
+
+  <article class="entry">
+    <div class="row">
+      <div class="main">
+        <h3>Assessment reporting for a GCC energy-sector client</h3>
+        <p class="status meta"><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span>Used on a real client programme</p>
+        <p class="lead">Individual reports for the 15 participants of a leadership programme, and a module report that was presented to the client’s CEO.</p>
+        <p>The reporting workflow produced the participant reports and the CEO-facing module report in dated editions from September to October 2026.</p>
+        <p>The same project includes a full-stack prototype of an assessment platform: React and TypeScript on Supabase and PostgreSQL, with spreadsheet and Google Sheets ingestion, organisation-scoped access, and participant dashboards for attendance, pre and post assessments and coaching feedback. The reporting workflow has run on real programme data. The web platform is a prototype.</p>
+      </div>
+      <aside class="margin">
+        <dl class="facts meta">
+          <div><dt>Where</dt><dd>iLead Swiss Institute, for a client</dd></div>
+          <div><dt>Built with</dt><dd>React, TypeScript, Supabase, PostgreSQL, Codex and Claude Code</dd></div>
+        </dl>
+        <p class="note plain">The reports do not claim independently measured improvement at work. Faculty validation of the qualitative mapping was still pending.</p>
+      </aside>
+    </div>
+  </article>
+
+  <article class="entry">
+    <div class="row">
+      <div class="main">
+        <h3>Agent evaluation: PersonalHarness, Phoenix and Ouroboros3</h3>
+        <p class="status meta"><span class="pips" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></span>Research</p>
+        <p class="lead">One question drives this work: is an agent setup better, or only more expensive? The target metric is verified task accuracy divided by complete task cost.</p>
+        <p>PersonalHarness is a Python orchestration harness with typed contracts, parallel candidates, adversarial review, checkpoints and enforced budgets. With it I ran <mark data-note="n-trials">144 controlled benchmark trials</mark> with frozen fixtures, fixed model settings, repeated trials and safety gates.</p>
+        <p>Phoenix adds replayable agent evaluation, cost tracking and reproducible statistical simulations. It recorded 14 qualified paired comparisons, including a 10-task product pilot. Ouroboros3 is the rebuild, with reproducible source reconstruction, GitHub Actions CI, 10 Docker-isolated task environments and a 563-test suite.</p>
+      </div>
+      <aside class="margin">
+        <dl class="facts meta">
+          <div><dt>When</dt><dd>2026, independent</dd></div>
+          <div><dt>Built with</dt><dd>Python, JavaScript, Docker, GitHub Actions</dd></div>
+        </dl>
+        <p class="note" id="n-trials">72 trials on editing modes and 72 on context-recovery strategies.</p>
+        <p class="note plain">The experiment design changes one decision point at a time while the rest stay frozen. Its measurement campaign has not run live yet, so that part is a design, not a result.</p>
+      </aside>
+    </div>
+  </article>
+
+  <article class="entry last">
+    <div class="row">
+      <div class="main">
+        <h3>Dialogo: agent orchestration</h3>
+        <p class="status meta"><span class="pips" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i></span>Prototype</p>
+        <p class="lead">An early-stage venture I co-founded to connect language models, tools and business applications.</p>
+        <p>I led the applied R&amp;D. A Python retrieval prototype used LangChain, Qdrant, FastEmbed and FlashRank for document ingestion, semantic retrieval and reranking of technical documentation. Browser and desktop actions ran through Robocorp against structured workflow plans, with bounded retries and OCR-based step verification.</p>
+        <p>I presented enterprise use cases and architecture covering agent orchestration, MCP connectors and API integration, delivered product demos and coordinated partner sandbox evaluations. Dialogo was one of 22 startups in Plug and Play Tirana’s first accelerator, in 2025.</p>
+      </div>
+      <aside class="margin">
+        <dl class="facts meta">
+          <div><dt>When</dt><dd>2023 to January 2026</dd></div>
+          <div><dt>Built with</dt><dd>Python, LangChain, Qdrant, FastEmbed, FlashRank, Robocorp</dd></div>
+        </dl>
+        <p class="note plain">Dialogo stayed at research and prototype stage.</p>
+      </aside>
+    </div>
+  </article>
+</section>
+
+<section class="band" id="experience" aria-labelledby="h-exp">
+  <div class="band-head">
+    <h2 id="h-exp">Experience</h2>
+  </div>
+  <div class="row">
+    <div class="main">
+      <ol class="roles">
+        <li>
+          <h3>Business development and project manager</h3>
+          <p class="meta">iLead Swiss Institute. Late 2023 to present. Remote, for clients in Saudi Arabia.</p>
+          <ul class="plainlist">
+            <li>Originated and closed $500K in signed consulting contracts in my first year in sales, turning Saudi client requirements into scoped proposals, commercial models and negotiated engagements.</li>
+            <li>Managed multi-million-SAR consulting project deliveries for Saudi partners, coordinating internal teams, outside experts and stakeholders from graduate programmes to board and C-suite audiences.</li>
+            <li>Managed Saudi client programmes, including engagements for a major Saudi aviation and logistics client and three AI Awareness and Microsoft Copilot cohorts.</li>
+            <li>Defined and tracked programme KPIs and ran project governance: status meetings, steering updates and approval gates.</li>
+            <li>Built the proposal workflow and the CRM and call-note tools described above.</li>
+          </ul>
+        </li>
+        <li>
+          <h3>Co-founder, AI agent orchestration and R&amp;D</h3>
+          <p class="meta">Dialogo AI. 2023 to January 2026. Tirana and remote.</p>
+          <ul class="plainlist">
+            <li>Led applied R&amp;D into assistants, AI-agent orchestration and workflow automation, and designed and tested prototypes connecting language models, tools, APIs and business applications.</li>
+            <li>Researched and qualified enterprise AI use cases, and turned technical concepts into product decks, demonstrations and architecture materials.</li>
+            <li>Delivery ran in Agile and Scrum.</li>
+          </ul>
+        </li>
+        <li>
+          <h3>Advisor to the Minister</h3>
+          <p class="meta">Ministry of Political System and Inter-Community Relations, North Macedonia. 2019 to 2020.</p>
+          <ul class="plainlist">
+            <li>Prepared government reports and policy recommendations and coordinated support for strategic priorities.</li>
+          </ul>
+        </li>
+        <li>
+          <h3>Research consultant and academic tutor</h3>
+          <p class="meta">Independent. 2015 to 2021.</p>
+          <ul class="plainlist">
+            <li>Coached clients on research design, data gathering, hypothesis development and academic writing.</li>
+          </ul>
+        </li>
+        <li>
+          <h3>Earlier</h3>
+          <ul class="plainlist">
+            <li>Research intern at the Parliamentary Institute of North Macedonia, 2015: comparative policy research on air pollution and green-energy responses, delivered to Members of Parliament.</li>
+            <li>Human resources intern at Ecolog International, 2014.</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="credentials" aria-labelledby="h-cred">
+  <div class="band-head">
+    <h2 id="h-cred">Credentials</h2>
+  </div>
+  <div class="cred">
+    <div>
+      <h3>Education</h3>
+      <ul>
+        <li>Bachelor of Arts in International Relations, minor in Economics. American University in Bulgaria, 2012 to 2017.</li>
+        <li>Graduate studies in Diplomacy, M.A. programme. South East European University and Metropolitan University Prague. All taught coursework completed with a 10 out of 10 average. Thesis pending.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Certificates and recognition</h3>
+      <ul>
+        <li>Google Data Analytics Professional Certificate, 2022.</li>
+        <li>Modern Big Data Analysis with SQL, a Cloudera specialisation on Coursera, 2023.</li>
+        <li>Goethe-Institut AI2Amplify Fellow and AI Hackathon Winner, 2023. Built an LLM-based aid-worker prototype for a WaterAid use case.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Languages</h3>
+      <ul>
+        <li>English, C2. TOEFL 120 out of 120.</li>
+        <li>Albanian, native.</li>
+        <li>Italian, B2.</li>
+        <li>Macedonian, B1.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Tools and methods</h3>
+      <ul>
+        <li>Python, JavaScript and Node.js, TypeScript and React, SQL, Supabase and PostgreSQL, Pydantic. FastAPI and Next.js for prototypes.</li>
+        <li>LangChain, Qdrant, retrieval-augmented generation, MCP integration design, Playwright, Robocorp, Whisper, LLM APIs, structured outputs with human review.</li>
+        <li>Git, GitHub Actions, Docker test environments, Jira, Power BI, Tableau. Claude Code and Codex CLI in daily use.</li>
+        <li>Business analysis in practice: requirements documents, user stories with acceptance criteria, BPMN process models, DMN decision tables, MoSCoW prioritisation.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact" aria-labelledby="h-contact">
+  <h2 id="h-contact">Get in touch</h2>
+  <p class="lede" style="margin-top:1rem;max-width:40rem">For a conversation about an AI use case, delivery for a Saudi client, or anything on this page.</p>
+  <ul class="links">
+    <li><a class="email" data-u="armir.celiku" data-d="gmail.com" href="#contact">armir.celiku at gmail.com</a></li>
+    <li><a href="https://www.linkedin.com/in/armir-celiku-0b42312a9">LinkedIn</a></li>
+    <li><a href="https://github.com/ACeliku">GitHub</a></li>
+  </ul>
+</section>
+
+</main>
+
+<footer class="foot meta">
+  <p>Client names are left out throughout. Updated December 2026.</p>
+  <p>One HTML file and one stylesheet. No cookies, no analytics.</p>
+</footer>
+
+</div>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
